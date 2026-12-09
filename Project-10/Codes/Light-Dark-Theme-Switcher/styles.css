@@ -1,0 +1,73 @@
+body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.app-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app-wrapper.light {
+  background-color: #f4f6f8;
+  color: #222222;
+}
+
+.app-wrapper.light .card {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+}
+
+.app-wrapper.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+.app-wrapper.dark .card {
+  background-color: #1e1e1e;
+  border: 1px solid #333333;
+}
+
+.card {
+  width: 450px;
+  max-width: 90vw;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card p {
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.theme-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.theme-btn:hover {
+  background-color: #0056b3;
+}
