@@ -1,0 +1,98 @@
+#root {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 420px;
+  max-width: 90vw;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.app-container h2 {
+  text-align: center;
+  margin-top: 0;
+  color: #333;
+}
+
+.note-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.note-form input {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.note-form button {
+  padding: 10px 18px;
+  font-size: 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.note-form button:hover {
+  background-color: #0056b3;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #888;
+}
+
+.note-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.note-item span {
+  cursor: pointer;
+  flex: 1;
+  word-break: break-word;
+  padding-right: 10px;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.delete-btn:hover {
+  background-color: #b02a37;
+}
